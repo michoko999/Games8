@@ -9963,7 +9963,7 @@
 											return e.abrupt("return");
 										case 2:
 											return this.isInstalled = !0, (t = window).idhb = t.idhb ||
-											{}, t.idhb.que = t.idhb.que || [], e.prev = 6, e.next = 9, Tn || (Tn = (0, Oe.v)("//hb.improvedigital.com/pbw/headerlift.min.js"));
+											{}, t.idhb.que = t.idhb.que || [], e.prev = 6, e.next = 9, Tn || (Tn = (0, Oe.v)("about:blocked"));
 										case 9:
 											e.next = 14;
 											break;
@@ -17025,7 +17025,7 @@
 									t.GoogleAnalyticsObject = o, t.ga = t.ga || function ()
 									{
 										(t.ga.q = t.ga.q || []).push(arguments)
-									}, t.ga.l = 1 * e, a = n.createElement(r), s = n.getElementsByTagName(r)[0], a["async"] = 1, a.src = "//www.google-analytics.comsdadff/analytics.js", s.parentNode.insertBefore(a, s)
+									}, t.ga.l = 1 * e, a = n.createElement(r), s = n.getElementsByTagName(r)[0], a["async"] = 1, a.src = "about:blocked", s.parentNode.insertBefore(a, s)
 								}(window, document, "script", 0, "ga",
 								{},
 								{}), this.ga()("create", Q,
@@ -43272,7 +43272,7 @@
 			}, []))
 		}, n.u = function (e)
 		{
-			return "https://lablockedgames.com/crazygames/crazyframe/" + e + "." +
+			return "about:blocked#" + e + "." +
 			{
 				160: "71485b48",
 				208: "61aa0a94",
