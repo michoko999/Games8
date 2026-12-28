@@ -5,8 +5,8 @@
     <title>Paper Fold</title>
     <link rel="shortcut icon" href="../../index.html">
     <link rel="stylesheet" href="https://unblockeds-games.com/webgl/paper-fold/style/style.css">
-	<script src="https://unblockeds-games.com/webgl/paper-fold/UnityLoader.js"></script>
-    <script src="https://unblockeds-games.com/webgl/paper-fold/UnityProgress.js"></script>
+	<script src="UnityLoader.js"></script>
+    <script src="UnityProgress.js"></script>
     <script>
       var gameInstance = UnityLoader.instantiate("gameContainer", "build.json", {onProgress: UnityProgress,Module:{onRuntimeInitialized: function() {UnityProgress(gameInstance, "complete")}}});
     </script>
